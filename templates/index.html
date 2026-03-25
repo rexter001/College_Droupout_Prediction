@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Dropout Risk Analyzer</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+    <div class="container">
+
+        <h1>Girl Student Dropout Analyzer</h1>
+        <p class="subtitle">Predict dropout risk using attendance and marks</p>
+
+        <form action="/predict" method="post">
+
+            <label>Name</label>
+            <input type="text" name="name" required>
+
+            <label>Attendance (%)</label>
+            <input type="number" name="attendance" required>
+
+            <label>Marks</label>
+            <input type="number" name="marks" required>
+
+            <button type="submit">Analyze Risk</button>
+
+        </form>
+
+    </div>
+
+</body>
+
+</html>
